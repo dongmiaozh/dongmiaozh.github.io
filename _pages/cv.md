@@ -69,4 +69,4 @@ author_profile: true
 
 {% include base_path %}
 
-[download CV here]({{ base_path }}/files/DONGMIAO ZHANG_CV_01_04_2025.pdf)
+[download CV here]({{ base_path }}/files/CV_Dongmiao_Zhang_2025_08.pdf)
