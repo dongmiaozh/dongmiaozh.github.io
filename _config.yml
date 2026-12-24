@@ -73,9 +73,11 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  "goatcounter" # "goatcounter" or "google-gtag" (Google Analytics 4); old: "google", "google-universal", "custom"
+  goatcounter:
+    code                 :  "dongmiaozh" # your GoatCounter site code, e.g. "dongmiaozh" for dongmiaozh.goatcounter.com
   google:
-    tracking_id          :
+    tracking_id          :  "" # Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX" (used when provider is "google-gtag")
 
 
 # Site Author
