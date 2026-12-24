@@ -48,9 +48,9 @@ redirect_from:
   
 </style>
 
-Hi! I'm a postdoctoral researcher at Block Center for Technology and Society, Heinz College, Carnegie Mellon University.
+Hi! I'm an economist at Bloomberg Economics in New York, where I study how AI is reshaping jobs, markets and the wider economy. My recent work tracks AI-related hiring and firing, how markets value each layer of the AI stack, and what frontier AI labs mean for the economy. You can find my Bloomberg pieces on the [Research](/publications/) page.
 
-Before joining CMU, I was a Marie Curie research fellow for the [POLISS](https://poliss.eu/) project and a 
+Before joining Bloomberg, I was a postdoctoral researcher at the Block Center for Technology and Society, Heinz College, Carnegie Mellon University. Before that, I was a Marie Curie research fellow for the [POLISS](https://poliss.eu/) project and a 
 PhD candidate at Utrecht University in the Department of Human Geography and Spatial Planning. I was fortunate to work under the supervision of Prof Ron Boschma, Pierre Alex Balland and Andrea Morrison. I graduated with a Master's in Public Administration from the London School of Economics and Political Science, specialising in Public and Economic Policy. 
 
 Broadly speaking, I'm keen to understand how we can leverage AI to maximize human potential and deliver inclusive and equitable growth. My PhD thesis looks into how complementarity might shape AI's impact on the labour market. I use a combination of econometric methods, network science, and natural language processing (NLP) techniques to study the topic. Using administrative data, AI patent and adoption data in the Netherlands and the U.S., the findings show that workers and regions with complementary skills to AI are more likely to benefit from its progress, while others are at risk of losing out. 

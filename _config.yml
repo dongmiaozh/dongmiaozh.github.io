@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dongmiao Zhang"
 title_separator          : "-"
 name                     : &name "Dongmiao Zhang"
-description              : &description "Postdoctoral researcher @ CMU"
+description              : &description "Economist @ Bloomberg Economics"
 url                      : https://dongmiaozh.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dongmiaozh/dongmiaozh.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Dongmiao Zhang"
   avatar           : "profile.png"
-  bio              : "Postdoctoral researcher @ CMU"
-  location         : "Pittsburgh, USA"
+  bio              : "Economist @ Bloomberg Economics"
+  location         : "New York, USA"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=xYsfF4wAAAAJ&hl=en"
@@ -252,6 +252,10 @@ defaults:
 publication_category:
   published:
     title: 'Published papers'
+  terminal:
+    title: 'Bloomberg Economics research (Bloomberg Terminal)'
+  essays:
+    title: 'Essays'
   work_in_progress:
     title: 'Work in progress'
 

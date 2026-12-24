@@ -43,6 +43,9 @@
     {% elsif post.collection == 'publications' %}
       {% if post.categories contains "published" %}
         <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+      {% elsif post.categories contains "terminal" or post.categories contains "essays" %}
+        <p>{{ post.authors }}<br>
+        <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%B %Y" }}</p>
       {% elsif post.categories contains "work_in_progress" %}
         <p><strong>Author:</strong> {{ post.author }}<br>
         <strong>Status:</strong> {{ post.status }}<br>
@@ -55,7 +58,11 @@
     {% elsif post.excerpt and site.read_more == 'enabled' %}
       <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
-    
+
+    {% if post.categories contains "terminal" or post.categories contains "essays" %}
+      {% include terminal-link.html item=post %}
+    {% endif %}
+
     {% if post.citation and post.paperurl and post.slidesurl %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a></p>
     {% elsif post.citation and post.paperurl %}

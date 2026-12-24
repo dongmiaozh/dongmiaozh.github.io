@@ -1,0 +1,22 @@
+{%- comment -%}
+  Links for a Bloomberg Terminal piece or an essay. Used on the Publications list and on each piece's own page.
+  Output has no leading spaces, so Markdown pages don't turn it into a code block.
+  Front matter it reads:
+    terminal_id   – the story ID you use with NSN <ID> <GO>. Builds the link https://blinks.bloomberg.com/news/stories/<ID>
+    terminal_url  – a Terminal screen link to use when there is no story ID (e.g. the Orange Book's NI ORANGEBOOK screen)
+    terminal_code – the Terminal command shown next to terminal_url
+    links         – extra public links, each with a label and a url
+{%- endcomment -%}
+{%- assign item = include.item -%}
+{%- if item.categories contains "terminal" -%}
+{%- if item.terminal_id and item.terminal_id != "" -%}
+<p class="terminal-link"><a href="https://blinks.bloomberg.com/news/stories/{{ item.terminal_id }}">Read the full piece on the Bloomberg Terminal</a> &middot; <code>NSN {{ item.terminal_id }} &lt;GO&gt;</code></p>
+{%- elsif item.terminal_url and item.terminal_url != "" -%}
+<p class="terminal-link"><a href="{{ item.terminal_url }}">Read the full piece on the Bloomberg Terminal</a>{% if item.terminal_code %} &middot; <code>{{ item.terminal_code }} &lt;GO&gt;</code>{% endif %}</p>
+{%- else -%}
+<p class="terminal-link">Full piece available on the Bloomberg Terminal.</p>
+{%- endif -%}
+{%- endif -%}
+{%- if item.links -%}
+<p class="terminal-link">{% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+{%- endif -%}
