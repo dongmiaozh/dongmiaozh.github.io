@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dongmiao Zhang"
 title_separator          : "-"
 name                     : &name "Dongmiao Zhang"
-description              : &description "Economist @ Bloomberg Economics"
+description              : &description "AI and Innovation Economist @ Bloomberg"
 url                      : https://dongmiaozh.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dongmiaozh/dongmiaozh.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Dongmiao Zhang"
   avatar           : "profile.png"
-  bio              : "Economist @ Bloomberg Economics"
+  bio              : "AI and Innovation Economist @ Bloomberg"
   location         : "New York, USA"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

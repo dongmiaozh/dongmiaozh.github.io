@@ -48,7 +48,13 @@ redirect_from:
   
 </style>
 
-Hi! I'm an economist at Bloomberg Economics in New York, where I study how AI is reshaping jobs, markets and the wider economy. My recent work tracks AI-related hiring and firing, how markets value each layer of the AI stack, and what frontier AI labs mean for the economy. You can find my Bloomberg pieces on the [Research](/publications/) page.
+Hi! I'm an AI and innovation economist at Bloomberg Economics, based in New York. I lead the AI and innovation research stream in the Structural Economics team and am building our research around three themes:
+
+- **AI and labour market dynamics:** how AI reshapes hiring, firing and the demand for skills, including our AI Jobs Monitor, built from more than 98,000 Bloomberg News articles.
+- **Market valuations of the AI stack:** how markets price each layer of the AI stack, from chips and data centers to models and applications, and where financial stress is building.
+- **AI and macroeconomics:** what AI means for inflation, interest rates and income distribution.
+
+You can find my Bloomberg research on the [Research](/publications/) page.
 
 Before joining Bloomberg, I was a postdoctoral researcher at the Block Center for Technology and Society, Heinz College, Carnegie Mellon University. Before that, I was a Marie Curie research fellow for the [POLISS](https://poliss.eu/) project and a 
 PhD candidate at Utrecht University in the Department of Human Geography and Spatial Planning. I was fortunate to work under the supervision of Prof Ron Boschma, Pierre Alex Balland and Andrea Morrison. I graduated with a Master's in Public Administration from the London School of Economics and Political Science, specialising in Public and Economic Policy. 
